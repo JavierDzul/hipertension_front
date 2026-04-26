@@ -1,0 +1,16 @@
+:root {
+  --bg-app: #ebe7e2;
+  --bg-screen: #f8f5f1;
+  --card: #ffffff;
+  --border: #e8e1d9;
+  --text-main: #123f59;
+  --text-soft: #6c7278;
+  --blue: #0f5f84;
+  --blue-2: #1e759d;
+  --green: #2f7c56;
+  --green-soft: #d5f0dd;
+  --green-card: #eef8f0;
+  --accent: #9f6507;
+  --danger: #b42318;
+  --shadow: 0 10px 30px rgba(0, 0, 0, 0.06);
+}
